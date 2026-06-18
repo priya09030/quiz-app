@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            width: 350px;
+            margin: 80px auto;
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            margin: 8px 0;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .correct {
+            background-color: #4CAF50 !important;
+            color: white;
+        }
+
+        .wrong {
+            background-color: #f44336 !important;
+            color: white;
+        }
+
+        #timer {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        #nextBtn {
+            background: #667eea;
+            color: white;
+        }
+
+        #restartBtn {
+            background: green;
+            color: white;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Quiz App</h2>
+
+    <div id="timer">Time: 10</div>
+
+    <h3 id="question"></h3>
+
+    <div id="options"></div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    <button id="restartBtn" onclick="restartQuiz()">Restart</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
